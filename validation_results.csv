@@ -1,0 +1,6 @@
+<CodeBlock language="csv" editable>
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,simulation_console.png
+T02,Missing or empty input,X,X,PASS,simulation_console.png
+T03,Constraint violation,X,X,PASS,waveform.png
+</CodeBlock>
