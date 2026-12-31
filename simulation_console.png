@@ -1,0 +1,9 @@
+Steps to create this file:
+1. Run the Verilog simulation.
+2. Open the simulation console.
+3. Check all 16 test cases.
+4. Check the missing-input and constraint-violation results.
+5. Take a screenshot of the actual console output.
+<AsyncImage query="Icarus Verilog simulation console showing binary testbench results terminal screenshot" aspectRatio="16:9" width="100%"/>
+
+<text color="secondary" size="xs">Reference image only. Upload your actual simulation console screenshot.</text>
