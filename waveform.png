@@ -1,0 +1,12 @@
+Steps to create this file:
+1. Open EDA Playground.
+2. Paste File 4 in the Design pane.
+3. Paste File 5 in the Testbench pane.
+4. Select Verilog and Icarus Verilog.
+5. Run the simulation.
+6. Open the generated VCD waveform using GTKWave.
+7. Add all five signals.
+8. Take a screenshot.
+<AsyncImage query="GTKWave digital logic simulation waveform viewer with reset enable input A input B output Y signals" aspectRatio="16:9" width="100%"/>
+
+<text color="secondary" size="xs">Reference image only. Upload your actual simulation waveform screenshot.</text>
